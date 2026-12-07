@@ -1,0 +1,7 @@
+{
+  "name": "Saquetto",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "react-vite"
+}
